@@ -19,3 +19,7 @@ The AI usage log for Tasks 2 to 7 is in the pair repository: [co2-pipeline/AI_US
 | 05.12.2026 | Claude Sonnet 5.5 (Anthropic) | Lab 5 Part B: Claude explained the Network tab of the browser DevTools and gave me templates with gaps for `get_films` and for the pandas questions. It also gave me the code for combining the films into one DataFrame and saving the CSV, and pointed out that `raise_for_status()` and the session were missing in my first version. | I found the URL and the JSON fields myself, corrected the selector to `a.year-link`, replaced `requests.get` with `session.get`, filled in the gaps, ran everything myself and tested the cache (second run: 0 downloads). I checked the number `87` against the page heading and wrote the Markdown notes and answers myself. I restarted the kernel and ran all cells to find and fix an error. |
 
 ---
+
+## Lab 8
+
+| 18.12.2026 | Claude Opus 5.5 (Anthropic) | Task 8: drafted the join script with `validate` and `indicator`, the UF 5 notebook with `groupby()` and chart, and this README. The details are in the team log: [AI_USAGE.md](https://github.com/chaymaeloukili/data-integration-projekt/blob/main/AI_USAGE.md). | Ran everything myself, checked the match rate, the numbers and the chart, did all Git steps and the reviews. |
